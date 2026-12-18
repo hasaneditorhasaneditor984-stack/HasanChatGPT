@@ -1,0 +1,387 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #080b16;
+  color:white;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  width: 100%;
+  max-width: 500px;
+  margin: auto;
+  padding: 18px;
+}
+
+header {
+  text-align: center;
+  padding: 25px 5px;
+}
+
+header {
+  color: #00e5ff;
+  font-size: 27px;
+  letter-spacing: 2px;
+}
+
+header p {
+color: aaa;
+margin-top: 8px;
+}
+
+.status {
+margin-top: 18px;
+padding: 12px;
+background: #142033;
+border-radius: 20px;
+}
+
+.dot {
+display: inline-block;
+width: 9px;
+height: 9px;
+background: #00ff88;
+border-radius: 50%;
+}
+
+.assistant {
+  text-align: center;
+  padding: 20px;
+  background: #111c30;
+  border-radius: 20px;
+}
+
+.avatar {
+font-size: 65px;
+margin-bottom:10px;
+}
+
+.assistant {
+  color: #00e5ff;
+}
+
+.assistant p{
+color: #aaa;
+margin-top: 8px;
+}
+
+.chat-box {
+height: 320px;
+overflow-y: auto;
+background: #111827;
+margin-top: 18px;
+padding: 15px;
+border-radius: 18px;
+}
+
+.messge {
+  padding: 13px;
+  margin-bottom: 12px;
+  border-radius: 13px;
+  line-height: 1.6;
+}
+
+.bot {
+  background: #1b3048;
+  color: #00e5ff;
+}
+
+.user {
+  background: #164a3b;
+ text-align: right;
+}
+
+.voice-settings {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+select {
+  padding: 13px;
+  backgrond: 17263a;
+  color: white;
+  border: 1px solod #00bcd4;
+  border-radius: 10px;
+}
+
+.input-area {
+  display: flex;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+select {
+ padding: 13px;
+ background: #17263a;
+ color: white;
+ border: 1px solid #00bcd4;
+ border-radius: 10px;
+}
+
+.input-area {
+  display: flex;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+input {
+  flex: 1;
+  width: 50%;
+  padding: 14px;
+  background: #17263a;
+  color: white;
+  border: 1px solid #00bcd4;
+  border-radius: 10px;
+  outline: none;
+}
+
+button {
+padding: 12px 15px;
+background: #00c8e8;
+color: #001018;
+border: none;
+border-radius: 10px;
+font-weight: bold;
+cursor: pointer;
+}
+
+.controls {
+display: flex;
+justify-content: center;
+gap: 15px;
+margin-top: 18px;
+}
+
+.shortcuts {
+display: flex;
+justify-content: center;
+gap: 15px;
+margin-top: 20px;
+}
+
+footer {
+text-align: center;
+padding: 25px;
+color: #888;
+font-size: 12px;
+}
+
+button:active {
+transform: scale(0.96);
+}
+
+.dashboard {
+margin-top: 25px;
+padding: 15px;
+background: #111c30;
+border-radius: 18px;
+}
+
+.dashboard h2 {
+text-align: center;
+color: #00e5ff;
+margin-bottom: 18px;
+}
+
+.tools-grid {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 12px;
+}
+
+.tools-grid button {
+min-height: 65px;
+background: #192b43;
+color: white;
+border: 1px solid #00c8e8;
+border-radius: 12px;
+font-size: 13px;
+}
+
+#toolMessage {
+margin-top: 15px;
+padding: 15px;
+background: #142033;
+border-radius: 12px;
+color: #00e5ff;
+line-height: 1.6;
+}
+
+/* HASAN AI PROFESSIONAL UI */
+
+html {
+width: 100%;
+overflow-x: hidden;
+scroll-behavior: smooth;
+}
+
+body {
+width: 100%;
+min-height: 100vh;
+overflow-x: hidden;
+background: #070b16;
+}
+
+.app {
+width: 100%;
+max-width: 480px;
+margin: 0 auto;
+padding: 16px;
+}
+
+/* ROBOT ASSISTANT */
+
+.assistant {
+width: 100%;
+margin: 15px auto;
+padding: 25px 15px;
+border: 1px solid #173e60;
+box-shadow: 0 0 20px #00bcd422;
+}
+
+.avatar {
+font-size: 75px;
+filter: drop-shadow(0 0 12px #00d9ff);
+}
+
+/* CHAT BOX */
+
+.chat-box {
+width: 100%;
+height: 320px;
+overflow-y: auto;
+overflow-x: hidden;
+}
+
+/* INPUT AREA */
+
+.input-area {
+width: 100%;
+display: flex;
+gap: 8px;
+}
+
+.input-area input {
+min-width: 0;
+width: 100%;
+}
+
+/* VOICE CONTROLS */
+
+.controls {
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 12px;
+}
+
+.controls button {
+min-width: 110px;
+}
+
+/* SHORTCUT BUTTONS */
+
+.shortcuts {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 12px;
+width: 100%;
+}
+
+.shortcuts button {
+width: 100%;
+min-height: 55px;
+}
+
+/* AI TOOLS */
+
+.dashboard {
+width: 100%;
+margin-top: 25px;
+}
+
+.tools-grid {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 12px;
+}
+
+.tools-grid button {
+width: 100%;
+min-height: 75px;
+font-size: 14px;
+}
+
+/* FOOTER */
+
+footer {
+width: 100%;
+text-align: center;
+padding: 25px 10px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 360px) {
+
+.app {
+padding: 10px;
+}
+
+header h1 {
+font-size: 23px;
+}
+
+.chat-box {
+height: 280px;
+}
+
+.tools-grid button {
+font-size: 12px;
+}
+
+}
+
+/* FIX AI TOOLS LAYOUT */
+
+.dashboard {
+width: 100% !important;
+max-width: 100%;
+display: block;
+grid-column: 1 / -1;
+}
+
+.tools-grid {
+width: 100%;
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 12px;
+}
+
+#toolMessage:empty {
+display: none;
+}
+
+.shortcuts {
+width: 100%;
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 12px;
+}
+
+.shortcuts button {
+width: 100%;
+min-height: 65px;
+}
+
+.app {
+width: 100%;
+max-width: 480px;
+margin: auto;
+}

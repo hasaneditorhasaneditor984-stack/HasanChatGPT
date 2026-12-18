@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Hasan ChatGPT AI</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+<header>
+
+<h1>HASAN CHATGPT</h1>
+
+<p>Your Personal AI Assistant</p>
+
+<div class="status">
+<span class="dot"></span>
+AI Assistant Online
+</div>
+
+</header>
+
+<section class="assistant">
+
+<div class="avatar">
+🤖
+</div>
+
+<h2>HASAN AI</h2>
+
+<p>Your Smart Digital Assistant</p>
+
+</section>
+
+<section class="chat-box" id="chatBox">
+
+<div class="message bot">
+
+Hello! I am Hasan ChatGPT AI.
+
+How can I help you today?
+
+</div>
+
+</section>
+
+<section class="voice-settings">
+
+<label>Select AI Voice</label>
+
+<select id="voiceSelect">
+
+<option value="male">
+Male Voice
+</option>
+
+<option value="female">
+Female Voice
+</option>
+
+</select>
+
+<label>Select Language</label>
+
+<select id="language">
+
+<option value="en-US">
+English
+</option>
+
+<option value="ur-PK">
+Urdu
+</option>
+
+<option value="hi-IN">
+Hindi
+</option>
+
+</select>
+
+</section>
+
+<section class="input-area">
+
+<input
+type="text"
+id="userInput"
+placeholder="Ask Hasan anything..."
+>
+
+<button onclick="sendMessage()">
+Send
+</button>
+
+</section>
+
+<section class="controls">
+
+<button onclick="startVoice()">
+🎤 Speak
+</button>
+
+<button onclick="stopVoice()">
+⏹ Stop
+</button>
+
+</section>
+
+<section class="shortcuts">
+  
+  <section class="dashboard">
+
+<h2>AI TOOLS</h2>
+
+<div class="tools-grid">
+
+<button onclick="openTool('coding')">
+💻 Coding Studio
+</button>
+
+<button onclick="openTool('voice')">
+🎤 Voice Studio
+</button>
+
+<button onclick="openTool('image')">
+🖼 Image Studio
+</button>
+
+<button onclick="openTool('video')">
+🎬 Video Studio
+</button>
+
+<button onclick="openTool('control')">
+📱 App Control
+</button>
+
+<button onclick="openTool('settings')">
+⚙ Settings
+</button>
+
+</div>
+
+</section>
+
+<div id="toolMessage"></div>
+
+<button onclick="openApp('youtube')">
+YouTube
+</button>
+
+<button onclick="openApp('whatsapp')">
+WhatsApp
+</button>
+
+</section>
+
+<footer>
+
+<p>Powered By Hasan ChatGPT AI</p>
+
+<p>Version 1.0</p>
+
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
